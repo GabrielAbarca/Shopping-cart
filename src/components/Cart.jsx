@@ -1,4 +1,4 @@
-import { CartIcon, ClearCartIcon } from './icons.jsx'
+import { CartIcon, ClearCartIcon } from './Icons.jsx'
 import { useId } from 'react'
 import { useCart } from '../hooks/useCart.js'
 import './Cart.css'
